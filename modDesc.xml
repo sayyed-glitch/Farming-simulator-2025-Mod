@@ -1,28 +1,30 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="92">
     <author>Sayyed Glitch (QA Specialist)</author>
-    <version>3.3.0.0</version>
+    <version>3.4.0.0</version>
     <title>
-        <en>Engine Logic Validator: Money Module (Sayyed Glitch)</en>
-        <de>Engine Logic Validator: Geldmodul (Sayyed Glitch)</de>
+        <en>Engine Logic &amp; Physics Validator (Sayyed Glitch)</en>
+        <de>Engine Logic &amp; Physics Validator (Sayyed Glitch)</de>
     </title>
     <description>
         <en><![CDATA[Technical Portfolio Project by Sayyed Glitch.
-Validation Module for Game Engine Currency Logic.
+Validation Module for Game Engine Currency Logic & Physics Constants.
 
 TEST PROTOCOLS:
 - CREDIT INJECTION: CTRL + ALT + 0 ($1M)
 - DEBIT DEDUCTION: CTRL + ALT + 9 ($1M)
+- PHYSICS STRESS TEST: CTRL + ALT + G (Gravity Constant Manipulation)
 - THROTTLE VALIDATION: 100ms Input Buffer
 
 Developer: Zaid Sayyed (Sayyed Glitch)
 GitHub: https://github.com/sayyed-glitch]]></en>
         <de><![CDATA[Technisches Portfolio-Projekt von Sayyed Glitch.
-Validierungsmodul für die Währungslogik der Game Engine.
+Validierungsmodul für Währungslogik und Physikkonstanten der Game Engine.
 
 TESTPROTOKOLLE:
 - CREDIT-INJEKTION: STRG + ALT + 0 ($1M)
 - DEBIT-ABZUG: STRG + ALT + 9 ($1M)
+- PHYSIK-STRESSTEST: STRG + ALT + G (Manipulation der Gravitationskonstanten)
 - THROTTLE-VALIDIERUNG: 100ms Input-Puffer
 
 Entwickler: Zaid Sayyed (Sayyed Glitch)
