@@ -1,0 +1,65 @@
+# Money Tool (Sayyed Glitch Edition)
+Instructions for Farming Simulator 25
+
+## 🎮 How to Use (In-Game Controls):
+*   💵 **ADD $1,000,000**: Hold **CTRL + ALT** and press **0**.
+*   💸 **REMOVE $1,000,000**: Hold **CTRL + ALT** and press **9**.
+*   🕒 **HOLD FOR FAST MONEY**: If you hold the keys down, the money will keep adding/removing every 0.5 seconds!
+
+---
+
+## 🛠️ How to Change Money, Keys, or Speed (For Everyone):
+
+If you want to change how much money you get or use different keys, follow these simple steps:
+
+### 1. Open the File:
+Open the folder `mods/money/` and right-click **`MoneyTool.lua`**. Select "Open with Notepad" (or any text editor).
+
+### 2. Change the Values:
+Look for these EXACT line numbers in the file:
+
+*   **To change the Add Amount ($1,000,000):**
+    Go to **Line 18** and change the number `1000000`.
+*   **To change the Remove Amount (-$1,000,000):**
+    Go to **Line 19** and change the number `-1000000`.
+*   **To change the Speed (how fast money adds while holding):**
+    Go to **Line 22** and change `500`. 
+    (Example: `100` is very fast, `1000` is slow).
+
+### 3. To Change the Shortcut Keys:
+Go to **Line 25** (for Add) and **Line 26** (for Remove). 
+Replace `Input.KEY_0` or `Input.KEY_9` with any of these common keys:
+
+*   **Keyboard Numbers:** `Input.KEY_1`, `Input.KEY_2`, etc.
+*   **Letters:** `Input.KEY_m`, `Input.KEY_k`, `Input.KEY_p`, etc.
+*   **Examples:** 
+    - To use key 'M', type: `Input.KEY_m`
+    - To use key '1', type: `Input.KEY_1`
+
+**Important:** Always keep the `Input.KEY_` part exactly as it is!
+
+### 4. Save and Play:
+Save the file (Ctrl + S) and **Restart the Game** for changes to take effect.
+
+---
+
+## 🚀 Troubleshooting (If it doesn't work):
+1.  **Join a Farm**: You MUST join a farm (ESC -> Silhouette Icon) to add money.
+2.  **Multiplayer**: If playing on a server, you must have **Admin Privileges**.
+3.  **Active Mod**: Ensure "Money Tool (Sayyed Glitch Edition)" is enabled (blue checkmark) when starting your savegame.
+
+---
+Created by **Sayyed Glitch**
+GitHub: https://github.com/sayyed-glitch
+
+-----------------------------------------------------------------------------------------------------------
+1. Technical Fixes (Why it works now)
+New FS25 API: Replaced the broken addMoney code with the official consoleCommandCheatMoney method.
+This ensures the mod works in Multiplayer, handles Admin checks,
+and syncs across all players automatically.
+Stable Input: Changed the key detection system to a more reliable method that doesn't require 
+complex registration in the game menus—it just works out-of-the-box.
+💵 2. New Features
+Hold-to-Add (Long Press): You can now hold down the shortcut keys to continuously add or remove money! No more spamming your keyboard.
+Remove Money: Added a new function (CTRL + ALT + 9) to take away money if you accidentally add too much.
+Speed Control: By default, it adds money every 0.5 seconds while holding, but this can be easily changed to any speed in the file.
